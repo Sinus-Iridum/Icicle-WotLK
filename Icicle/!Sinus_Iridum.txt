@@ -1,0 +1,20 @@
+Icicle for WoW 3.3.5a
+Maintainer: Sinus_Iridum
+GitHub profile: https://github.com/Sinus-Iridum
+GitHub project: https://github.com/Sinus-Iridum/Icicle-WotLK
+Upstream revision: r335.01
+
+v1.00.001
+- Recognize Wrath nameplates by their border texture so cooldown icons appear
+  on native Frame and Button nameplates.
+- Skip unrelated tooltips and frames. Keep Aloft support and check that
+  the name region can return text before reading it.
+- Fixed the XML paths for the bundled LibDataBroker and AceHook libraries.
+- Show the fork version alongside the upstream revision at startup.
+
+v1.00.000
+- Fixed the nameplate scanner crash caused by reading an unrelated tooltip
+  region as text.
+
+r335.01
+- Release details unavailable.

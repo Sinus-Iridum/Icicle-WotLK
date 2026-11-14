@@ -1,0 +1,22 @@
+## X-GitHub-Repository: https://github.com/Sinus-Iridum/Icicle-WotLK
+## Interface: 30300
+## Title: Icicle
+## Notes: Adds enemy cooldowns to their nameplate
+## SavedVariables: Icicledb
+## Author: Thoth, Trolollolol - Sargeras - Molten-wow.com
+
+## X-Fork-Version: 1.00.001
+## X-IcicleBuild: WotLK 3.3.5a v1.00.001
+## X-Fork-Author: Sinus_Iridum
+## X-Maintainer: Sinus_Iridum
+## X-GitHub: https://github.com/Sinus-Iridum
+## X-Original-Revision: r335.01
+## X-Original-Author: Thoth, Trolollolol - Sargeras - Molten-wow.com
+## X-Original-Interface: 30300
+
+Icicle.xml
+settings.lua
+Icicle.lua
+IcicleCds.lua
+IcicleBuffs.lua
+sponsors.lua

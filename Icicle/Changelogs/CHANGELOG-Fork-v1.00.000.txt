@@ -1,0 +1,4 @@
+Icicle v1.00.000
+
+- Fixed the nameplate scanner crash caused by reading an unrelated tooltip
+  region as text.
